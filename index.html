@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sai Tulasi Chilakapati — AI/ML Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ───────── CURSOR ───────── -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ───────── NAV ───────── -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">ST<span class="accent">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#hero" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#expertise" class="nav-link">Expertise</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="btn-nav-resume open-resume-btn" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+      Resume
+    </button>
+    <button class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ───────── HERO ───────── -->
+  <section class="hero" id="hero">
+    <canvas id="particleCanvas"></canvas>
+
+    <div class="hero-content">
+      <div class="hero-left">
+        <div class="hero-tag glitch-container">
+          <span class="tag-text" data-text="AI/ML Engineer">AI/ML Engineer</span>
+        </div>
+        <h1 class="hero-name">
+          <span class="line-wrap"><span class="reveal-text">Sai Tulasi</span></span>
+          <span class="line-wrap"><span class="reveal-text delay-1">Chilakapati</span></span>
+        </h1>
+        <p class="hero-subtitle reveal-text delay-2">
+          Building the intelligence layer between data and decisions.<br/>
+          <span class="accent">GenAI · LLMs · Forecasting · MLOps</span>
+        </p>
+        <div class="hero-actions reveal-text delay-3">
+          <a href="#experience" class="btn btn-primary">View Work</a>
+          <button class="btn btn-resume open-resume-btn" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            Resume
+          </button>
+          <a href="#contact" class="btn btn-ghost">Let's Talk</a>
+        </div>
+        <div class="hero-stats reveal-text delay-4">
+          <div class="stat">
+            <span class="stat-num" data-target="2">0</span>
+            <span class="stat-unit">+</span>
+            <span class="stat-label">Years Exp.</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num" data-target="85">0</span>
+            <span class="stat-unit">%</span>
+            <span class="stat-label">Forecast Accuracy</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num" data-target="3">0</span>
+            <span class="stat-unit">+</span>
+            <span class="stat-label">Markets Served</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="photo-wrapper">
+          <div class="photo-ring"></div>
+          <div class="photo-ring ring-2"></div>
+          <div class="photo-glow"></div>
+          <img src="profile.jpg" alt="Sai Tulasi Chilakapati" class="hero-photo" />
+          <div class="photo-badge">
+            <span class="badge-dot"></span>
+            Available for roles
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ───────── MARQUEE ───────── -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Python</span><span class="dot">●</span>
+      <span>LangChain</span><span class="dot">●</span>
+      <span>LangGraph</span><span class="dot">●</span>
+      <span>RAG</span><span class="dot">●</span>
+      <span>GPT-4</span><span class="dot">●</span>
+      <span>Claude API</span><span class="dot">●</span>
+      <span>Prophet</span><span class="dot">●</span>
+      <span>TensorFlow</span><span class="dot">●</span>
+      <span>XGBoost</span><span class="dot">●</span>
+      <span>Azure ML</span><span class="dot">●</span>
+      <span>Streamlit</span><span class="dot">●</span>
+      <span>Vector DBs</span><span class="dot">●</span>
+      <span>Prompt Engineering</span><span class="dot">●</span>
+      <!-- duplicate for seamless loop -->
+      <span>Python</span><span class="dot">●</span>
+      <span>LangChain</span><span class="dot">●</span>
+      <span>LangGraph</span><span class="dot">●</span>
+      <span>RAG</span><span class="dot">●</span>
+      <span>GPT-4</span><span class="dot">●</span>
+      <span>Claude API</span><span class="dot">●</span>
+      <span>Prophet</span><span class="dot">●</span>
+      <span>TensorFlow</span><span class="dot">●</span>
+      <span>XGBoost</span><span class="dot">●</span>
+      <span>Azure ML</span><span class="dot">●</span>
+      <span>Streamlit</span><span class="dot">●</span>
+      <span>Vector DBs</span><span class="dot">●</span>
+      <span>Prompt Engineering</span><span class="dot">●</span>
+    </div>
+  </div>
+
+  <!-- ───────── ABOUT ───────── -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-label">/ about me</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title">I turn raw data into <span class="accent">intelligent systems</span></h2>
+          <p>
+            I'm an AI/ML practitioner with <strong>2+ years</strong> of hands-on experience building predictive models,
+            automated data pipelines, and production-grade Generative AI applications — covering the
+            full model lifecycle from data ingestion through deployment.
+          </p>
+          <p>
+            Currently at <strong>BodhiBytes</strong>, working on demand forecasting for <strong>Marico Limited</strong>
+            across Bangladesh, Vietnam and South Africa, while co-building an internal GenAI knowledge assistant
+            powered by GPT-4 and Claude.
+          </p>
+          <p>
+            I thrive at the intersection of <span class="accent">LLM engineering</span>,
+            <span class="accent">time-series forecasting</span>, and <span class="accent">supply-chain analytics</span>
+            — translating ambiguous business problems into measurable, production-ready AI solutions.
+          </p>
+          <div class="about-links">
+            <a href="mailto:saitulasi0731@gmail.com" class="about-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              saitulasi0731@gmail.com
+            </a>
+            <a href="https://linkedin.com/in/saitulasichilakapati" target="_blank" class="about-link">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/Ricky0731" target="_blank" class="about-link">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="about-terminal">
+          <div class="terminal-header">
+            <span class="t-dot red"></span>
+            <span class="t-dot yellow"></span>
+            <span class="t-dot green"></span>
+            <span class="t-title">sai@portfolio ~ </span>
+          </div>
+          <div class="terminal-body" id="terminalBody">
+            <div class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">whoami</span></div>
+            <div class="t-line t-out">sai_tulasi_chilakapati</div>
+            <div class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">cat role.txt</span></div>
+            <div class="t-line t-out">AI/ML Engineer @ BodhiBytes</div>
+            <div class="t-line t-out">Client: Marico Limited (FMCG)</div>
+            <div class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">python -c "print(accuracy)"</span></div>
+            <div class="t-line t-out accent-out">85% — two-month-ahead demand forecast</div>
+            <div class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">cat skills.json | jq .top5</span></div>
+            <div class="t-line t-out">[</div>
+            <div class="t-line t-out">&nbsp;&nbsp;"LLM Engineering",</div>
+            <div class="t-line t-out">&nbsp;&nbsp;"RAG Pipelines",</div>
+            <div class="t-line t-out">&nbsp;&nbsp;"Time-Series Forecasting",</div>
+            <div class="t-line t-out">&nbsp;&nbsp;"Agentic AI Workflows",</div>
+            <div class="t-line t-out">&nbsp;&nbsp;"MLOps & Deployment"</div>
+            <div class="t-line t-out">]</div>
+            <div class="t-line"><span class="t-prompt">$</span> <span class="t-cmd t-blink">▌</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── EXPERTISE ───────── -->
+  <section class="section expertise-section" id="expertise">
+    <div class="container">
+      <div class="section-label">/ expertise</div>
+      <h2 class="section-title">What I <span class="accent">Build</span></h2>
+
+      <div class="expertise-grid">
+
+        <div class="exp-card" data-index="01">
+          <div class="exp-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="24" cy="24" r="10"/>
+              <path d="M24 4v6M24 38v6M4 24h6M38 24h6M9.17 9.17l4.24 4.24M34.59 34.59l4.24 4.24M9.17 38.83l4.24-4.24M34.59 13.41l4.24-4.24"/>
+            </svg>
+          </div>
+          <h3>Generative AI & LLMs</h3>
+          <p>Building RAG systems, agentic workflows, and LLM evaluation pipelines with GPT-4, Claude, LangChain and LangGraph.</p>
+          <div class="exp-tags">
+            <span>RAG</span><span>Agents</span><span>Prompt Eng.</span><span>Guardrails</span>
+          </div>
+        </div>
+
+        <div class="exp-card" data-index="02">
+          <div class="exp-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polyline points="4,36 16,22 24,28 36,12 44,18"/>
+              <circle cx="4" cy="36" r="2"/><circle cx="16" cy="22" r="2"/>
+              <circle cx="24" cy="28" r="2"/><circle cx="36" cy="12" r="2"/>
+              <circle cx="44" cy="18" r="2"/>
+            </svg>
+          </div>
+          <h3>Time-Series Forecasting</h3>
+          <p>Demand sensing and forecasting models with Prophet, ARIMA and Statsmodels — encoded seasonality, trend, and business-cycle attributes.</p>
+          <div class="exp-tags">
+            <span>Prophet</span><span>ARIMA</span><span>Statsmodels</span><span>Demand Sensing</span>
+          </div>
+        </div>
+
+        <div class="exp-card" data-index="03">
+          <div class="exp-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="6" y="6" width="14" height="14" rx="2"/>
+              <rect x="28" y="6" width="14" height="14" rx="2"/>
+              <rect x="6" y="28" width="14" height="14" rx="2"/>
+              <rect x="28" y="28" width="14" height="14" rx="2"/>
+              <line x1="20" y1="13" x2="28" y2="13"/>
+              <line x1="13" y1="20" x2="13" y2="28"/>
+              <line x1="35" y1="20" x2="35" y2="28"/>
+              <line x1="20" y1="35" x2="28" y2="35"/>
+            </svg>
+          </div>
+          <h3>ML Engineering</h3>
+          <p>End-to-end model development with Scikit-learn, TensorFlow and XGBoost — feature engineering, cross-validation, and production evaluation.</p>
+          <div class="exp-tags">
+            <span>Scikit-learn</span><span>TensorFlow</span><span>XGBoost</span><span>CV</span>
+          </div>
+        </div>
+
+        <div class="exp-card" data-index="04">
+          <div class="exp-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <ellipse cx="24" cy="12" rx="18" ry="6"/>
+              <path d="M6 12v12c0 3.31 8.06 6 18 6s18-2.69 18-6V12"/>
+              <path d="M6 24v12c0 3.31 8.06 6 18 6s18-2.69 18-6V24"/>
+            </svg>
+          </div>
+          <h3>Data Engineering</h3>
+          <p>Python ETL pipelines for multi-source supply-chain datasets — ingestion, preprocessing, validation, and transformation at scale.</p>
+          <div class="exp-tags">
+            <span>ETL</span><span>Pandas</span><span>SQL</span><span>Multi-source</span>
+          </div>
+        </div>
+
+        <div class="exp-card" data-index="05">
+          <div class="exp-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="6" y="6" width="36" height="28" rx="3"/>
+              <line x1="6" y1="18" x2="42" y2="18"/>
+              <line x1="18" y1="34" x2="18" y2="42"/>
+              <line x1="30" y1="34" x2="30" y2="42"/>
+              <line x1="12" y1="42" x2="36" y2="42"/>
+            </svg>
+          </div>
+          <h3>MLOps & Deployment</h3>
+          <p>Shipping models to production with Azure ML Jobs, Streamlit dashboards, monitoring pipelines and automated ML workflows.</p>
+          <div class="exp-tags">
+            <span>Azure ML</span><span>Streamlit</span><span>Monitoring</span><span>Automation</span>
+          </div>
+        </div>
+
+        <div class="exp-card" data-index="06">
+          <div class="exp-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M24 4L4 14v10c0 11 8.4 21.3 20 24 11.6-2.7 20-13 20-24V14L24 4z"/>
+              <polyline points="16,24 21,29 32,18"/>
+            </svg>
+          </div>
+          <h3>Supply-Chain Analytics</h3>
+          <p>Demand planning, inventory optimization and stock risk analysis across global FMCG markets with stakeholder-facing dashboards.</p>
+          <div class="exp-tags">
+            <span>Demand Planning</span><span>Inventory</span><span>FMCG</span><span>Dashboards</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── EXPERIENCE ───────── -->
+  <section class="section experience-section" id="experience">
+    <div class="container">
+      <div class="section-label">/ experience</div>
+      <h2 class="section-title">Where I've <span class="accent">Worked</span></h2>
+
+      <div class="timeline">
+
+        <!-- JOB 1 -->
+        <div class="timeline-item active">
+          <div class="tl-dot"></div>
+          <div class="tl-connector"></div>
+          <div class="tl-card">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-role">Data Scientist</h3>
+                <p class="tl-company">BodhiBytes <span class="tl-client">· Client: Marico Limited (FMCG)</span></p>
+              </div>
+              <span class="tl-date">Jun 2025 — Present</span>
+            </div>
+
+            <div class="tl-projects">
+              <div class="tl-project">
+                <h4>📦 Demand Forecasting & ML Engineering</h4>
+                <ul>
+                  <li>Built & maintained Python ETL pipelines ingesting multi-source supply-chain datasets across <strong>Bangladesh, Vietnam & South Africa</strong>.</li>
+                  <li>Developed time-series models with <strong>Prophet, ARIMA, Statsmodels</strong> — encoding seasonality, trend, and business-cycle attributes.</li>
+                  <li>Reached <strong class="accent">85% accuracy</strong> on two-month-ahead demand forecasts, enabling proactive inventory planning.</li>
+                  <li>Designed a <strong>Demand Sensitivity Model</strong> with an interactive Streamlit dashboard for scenario simulation.</li>
+                  <li>Extended forecasting engine to South Africa by recalibrating logic and widening data ingestion.</li>
+                </ul>
+                <div class="tl-tech">
+                  <span>Python</span><span>Prophet</span><span>ARIMA</span><span>Statsmodels</span>
+                  <span>Scikit-learn</span><span>Pandas</span><span>SQL</span><span>Streamlit</span><span>Azure ML</span>
+                </div>
+              </div>
+
+              <div class="tl-project">
+                <h4>🤖 Enterprise Internal Knowledge Assistant</h4>
+                <ul>
+                  <li>Integrated <strong>OpenAI GPT-4</strong> and <strong>Anthropic Claude</strong> APIs into RAG workflows with prompt engineering for context-aware answers.</li>
+                  <li>Built agent-assisted ticket support workflows for internal process navigation and issue resolution.</li>
+                  <li>Implemented an <strong>AI-powered prompt evaluation agent</strong> scoring user prompts on a 10-point scale with feedback.</li>
+                  <li>Established LLM evaluation and guardrail mechanisms — cutting manual research effort for employees.</li>
+                </ul>
+                <div class="tl-tech">
+                  <span>GPT-4 API</span><span>Claude API</span><span>LangChain</span>
+                  <span>LangGraph</span><span>RAG</span><span>Vector DBs</span><span>Embeddings</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- JOB 2 -->
+        <div class="timeline-item">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-role">Machine Learning Intern</h3>
+                <p class="tl-company">XAGI</p>
+              </div>
+              <span class="tl-date">Dec 2024 — Apr 2025</span>
+            </div>
+            <ul class="tl-bullets">
+              <li>Lifted a <strong>leaf-disease detection model's accuracy by 20%</strong> through refined feature engineering and data-preprocessing approaches.</li>
+              <li>Built end-to-end predictive modeling workflows on <strong>TensorFlow</strong> and <strong>Scikit-learn</strong>, training models on large datasets.</li>
+            </ul>
+            <div class="tl-tech">
+              <span>TensorFlow</span><span>Scikit-learn</span><span>Feature Engineering</span><span>Python</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── PROJECTS ───────── -->
+  <section class="section projects-section" id="projects">
+    <div class="container">
+      <div class="section-label">/ projects</div>
+      <h2 class="section-title">What I've <span class="accent">Built</span></h2>
+
+      <div class="projects-grid">
+        <div class="project-card featured">
+          <div class="project-number">01</div>
+          <div class="project-content">
+            <div class="project-badges">
+              <span class="badge featured-badge">Featured</span>
+              <span class="badge">GenAI</span>
+              <span class="badge">Enterprise</span>
+            </div>
+            <h3>Enterprise Internal Knowledge Assistant</h3>
+            <p>
+              AI knowledge assistant with RAG, prompt engineering, and LLM guardrails. Features an AI prompt evaluation agent
+              scoring inputs on a 10-point scale to improve output quality across the enterprise.
+            </p>
+            <div class="project-tech">
+              <span>GPT-4</span><span>Claude</span><span>LangChain</span><span>LangGraph</span>
+              <span>RAG</span><span>Embeddings</span><span>Vector DBs</span>
+            </div>
+          </div>
+          <div class="project-visual">
+            <div class="project-diagram">
+              <div class="pd-node">User Query</div>
+              <div class="pd-arrow">→</div>
+              <div class="pd-node highlight">Vector DB</div>
+              <div class="pd-arrow">→</div>
+              <div class="pd-node">RAG + Guardrails</div>
+              <div class="pd-arrow">→</div>
+              <div class="pd-node accent-node">Eval Agent</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-number">02</div>
+          <div class="project-content">
+            <div class="project-badges">
+              <span class="badge">Agentic AI</span>
+              <span class="badge">NLP</span>
+            </div>
+            <h3>Agentic RAG — Resume to JD Matching</h3>
+            <p>
+              Built an agentic RAG system that evaluates resumes against job descriptions, surfacing candidate-role alignment.
+              Applied retrieval and contextual analysis over vector-stored documents to support automated screening and candidate evaluation.
+            </p>
+            <div class="project-tech">
+              <span>Python</span><span>LangChain</span><span>LangGraph</span>
+              <span>RAG</span><span>Vector Databases</span><span>NLP</span>
+            </div>
+            <a href="https://github.com/Ricky0731" target="_blank" class="project-link">
+              View on GitHub
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-number">03</div>
+          <div class="project-content">
+            <div class="project-badges">
+              <span class="badge">Production</span>
+              <span class="badge">FMCG</span>
+            </div>
+            <h3>Demand Sensitivity Model</h3>
+            <p>
+              Interactive Streamlit dashboard letting stakeholders simulate demand scenarios by adjusting business assumptions and
+              forecasting parameters. Backed by Prophet + ARIMA ensemble over multi-country supply-chain data.
+            </p>
+            <div class="project-tech">
+              <span>Prophet</span><span>ARIMA</span><span>Streamlit</span>
+              <span>Python</span><span>Azure ML</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── SKILLS WHEEL ───────── -->
+  <section class="section skills-section">
+    <div class="container">
+      <div class="section-label">/ tech stack</div>
+      <h2 class="section-title">The <span class="accent">Stack</span></h2>
+      <div class="skills-columns">
+
+        <div class="skill-group">
+          <h4>Languages & Data</h4>
+          <div class="skill-bars">
+            <div class="skill-bar-item"><span>Python</span><div class="bar"><div class="bar-fill" data-width="95"></div></div><span class="pct">95%</span></div>
+            <div class="skill-bar-item"><span>SQL</span><div class="bar"><div class="bar-fill" data-width="80"></div></div><span class="pct">80%</span></div>
+            <div class="skill-bar-item"><span>Pandas / NumPy</span><div class="bar"><div class="bar-fill" data-width="90"></div></div><span class="pct">90%</span></div>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4>ML & Forecasting</h4>
+          <div class="skill-bars">
+            <div class="skill-bar-item"><span>Scikit-learn</span><div class="bar"><div class="bar-fill" data-width="88"></div></div><span class="pct">88%</span></div>
+            <div class="skill-bar-item"><span>TensorFlow</span><div class="bar"><div class="bar-fill" data-width="78"></div></div><span class="pct">78%</span></div>
+            <div class="skill-bar-item"><span>Prophet / ARIMA</span><div class="bar"><div class="bar-fill" data-width="85"></div></div><span class="pct">85%</span></div>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4>GenAI & LLMs</h4>
+          <div class="skill-bars">
+            <div class="skill-bar-item"><span>LangChain / LangGraph</span><div class="bar"><div class="bar-fill" data-width="85"></div></div><span class="pct">85%</span></div>
+            <div class="skill-bar-item"><span>RAG & Embeddings</span><div class="bar"><div class="bar-fill" data-width="82"></div></div><span class="pct">82%</span></div>
+            <div class="skill-bar-item"><span>Prompt Engineering</span><div class="bar"><div class="bar-fill" data-width="90"></div></div><span class="pct">90%</span></div>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4>Cloud & MLOps</h4>
+          <div class="skill-bars">
+            <div class="skill-bar-item"><span>Azure ML</span><div class="bar"><div class="bar-fill" data-width="75"></div></div><span class="pct">75%</span></div>
+            <div class="skill-bar-item"><span>Streamlit</span><div class="bar"><div class="bar-fill" data-width="85"></div></div><span class="pct">85%</span></div>
+            <div class="skill-bar-item"><span>ETL Pipelines</span><div class="bar"><div class="bar-fill" data-width="88"></div></div><span class="pct">88%</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── EDUCATION ───────── -->
+  <section class="section education-section">
+    <div class="container">
+      <div class="section-label">/ education</div>
+      <h2 class="section-title">Academic <span class="accent">Foundation</span></h2>
+      <div class="edu-cards">
+        <div class="edu-card">
+          <div class="edu-year">2025</div>
+          <div class="edu-info">
+            <h3>B.Tech — Electronics & Communication Engineering (AI/ML)</h3>
+            <p>Vel Tech University</p>
+          </div>
+          <div class="edu-icon">🎓</div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-year">2021</div>
+          <div class="edu-info">
+            <h3>Diploma — Electronics</h3>
+            <p>GDMM College</p>
+          </div>
+          <div class="edu-icon">📐</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── CONTACT ───────── -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-label">/ contact</div>
+      <h2 class="section-title">Let's Build Something <span class="accent">Smart</span></h2>
+      <p class="contact-sub">Open to full-time roles, freelance projects, and interesting collaborations in AI/ML.</p>
+
+      <div class="contact-grid">
+        <a href="mailto:saitulasi0731@gmail.com" class="contact-card">
+          <div class="cc-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <h4>Email</h4>
+          <p>saitulasi0731@gmail.com</p>
+        </a>
+
+        <a href="https://linkedin.com/in/saitulasichilakapati" target="_blank" class="contact-card">
+          <div class="cc-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </div>
+          <h4>LinkedIn</h4>
+          <p>saitulasichilakapati</p>
+        </a>
+
+        <a href="https://github.com/Ricky0731" target="_blank" class="contact-card">
+          <div class="cc-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+          </div>
+          <h4>GitHub</h4>
+          <p>Ricky0731</p>
+        </a>
+
+        <a href="tel:+917893101453" class="contact-card">
+          <div class="cc-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.0 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          </div>
+          <h4>Phone</h4>
+          <p>+91 7893101453</p>
+        </a>
+      </div>
+
+      <div class="contact-location">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Bengaluru, India
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── FOOTER ───────── -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-logo">ST<span class="accent">.</span></span>
+      <p>© 2026 Sai Tulasi Chilakapati. Crafted with intention.</p>
+      <span class="footer-made">Bengaluru, India</span>
+    </div>
+  </footer>
+
+  <!-- ───────── RESUME MODAL ───────── -->
+  <div class="resume-modal" id="resumeModal" aria-hidden="true">
+    <div class="resume-modal-backdrop" id="resumeBackdrop"></div>
+    <div class="resume-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle">
+      <div class="resume-modal-header">
+        <div class="resume-modal-title-wrap">
+          <span class="resume-modal-dot"></span>
+          <h3 id="resumeModalTitle">Sai_Tulasi_Chilakapati_Resume.pdf</h3>
+        </div>
+        <div class="resume-modal-actions">
+          <a href="https://drive.google.com/file/d/1egRSyMP6L7xpBdVU-n5Dgc2RvzHYEBWD/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="rm-btn rm-btn-ghost">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Open in New Tab
+          </a>
+          <a href="https://drive.google.com/uc?export=download&id=1egRSyMP6L7xpBdVU-n5Dgc2RvzHYEBWD" target="_blank" rel="noopener noreferrer" class="rm-btn rm-btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download
+          </a>
+          <button class="rm-close" id="resumeCloseBtn" type="button" aria-label="Close resume preview">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="resume-modal-body">
+        <iframe id="resumeIframe" title="Sai Tulasi Chilakapati Resume" allow="autoplay"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
